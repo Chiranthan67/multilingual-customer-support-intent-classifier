@@ -1,0 +1,484 @@
+text,intent,language
+I was charged twice for my subscription this month,Billing Issue,English
+"My bill shows an incorrect amount, please help",Billing Issue,English
+I never authorized this payment on my account,Billing Issue,English
+There is an unexpected charge on my credit card,Billing Issue,English
+Why have I been billed for a service I cancelled?,Billing Issue,English
+My invoice doesn't match the quoted price,Billing Issue,English
+Billing error on last month's statement,Billing Issue,English
+I see a duplicate transaction on my bank statement,Billing Issue,English
+I was overcharged by $50 on my last bill,Billing Issue,English
+My credit card was charged without my permission,Billing Issue,English
+The billing amount is wrong on my account,Billing Issue,English
+I got a bill for something I never purchased,Billing Issue,English
+There are two charges for the same order on my account,Billing Issue,English
+My monthly fee increased without any notice,Billing Issue,English
+I want to dispute a charge on my account,Billing Issue,English
+Wrong amount deducted from my bank account,Billing Issue,English
+I am being charged for a cancelled subscription,Billing Issue,English
+My payment was processed twice by mistake,Billing Issue,English
+मुझे इस महीने दो बार चार्ज किया गया है,Billing Issue,Hindi
+"मेरा बिल गलत राशि दिखा रहा है, कृपया मदद करें",Billing Issue,Hindi
+मेरे खाते पर एक अनधिकृत शुल्क है,Billing Issue,Hindi
+मेरे क्रेडिट कार्ड पर गलत चार्ज लगा है,Billing Issue,Hindi
+मैंने जो सेवा रद्द की उसके लिए भी बिल आया है,Billing Issue,Hindi
+मेरा चालान सही नहीं है,Billing Issue,Hindi
+बैंक खाते से दो बार पैसे काटे गए,Billing Issue,Hindi
+मेरी सदस्यता रद्द करने के बाद भी शुल्क लिया गया,Billing Issue,Hindi
+ನನ್ನ ಬಿಲ್‌ನಲ್ಲಿ ತಪ್ಪಾದ ಮೊತ್ತ ತೋರಿಸುತ್ತಿದೆ,Billing Issue,Kannada
+ನನ್ನ ಕ್ರೆಡಿಟ್ ಕಾರ್ಡ್‌ನಲ್ಲಿ ಅನಿರೀಕ್ಷಿತ ಶುಲ್ಕ ಇದೆ,Billing Issue,Kannada
+ಈ ತಿಂಗಳು ನನಗೆ ಎರಡು ಬಾರಿ ಶುಲ್ಕ ವಿಧಿಸಲಾಗಿದೆ,Billing Issue,Kannada
+ನನ್ನ ಇನ್‌ವಾಯ್ಸ್ ತಪ್ಪಾಗಿದೆ,Billing Issue,Kannada
+ಅನಧಿಕೃತ ಶುಲ್ಕ ನನ್ನ ಖಾತೆಯಲ್ಲಿ ಕಾಣಿಸುತ್ತಿದೆ,Billing Issue,Kannada
+ಬ್ಯಾಂಕ್ ಖಾತೆಯಿಂದ ಎರಡು ಬಾರಿ ಹಣ ಕಡಿತಗೊಂಡಿದೆ,Billing Issue,Kannada
+இந்த மாதம் எனக்கு இரண்டு முறை கட்டணம் வசூலிக்கப்பட்டது,Billing Issue,Tamil
+என் பில்லில் தவறான தொகை காட்டுகிறது,Billing Issue,Tamil
+என் கணக்கில் அங்கீகரிக்கப்படாத கட்டணம் உள்ளது,Billing Issue,Tamil
+கிரெடிட் கார்டில் தவறான பற்று வைக்கப்பட்டுள்ளது,Billing Issue,Tamil
+ரத்து செய்த சேவைக்கும் பில் வந்துள்ளது,Billing Issue,Tamil
+ఈ నెలలో నాకు రెండు సార్లు ఛార్జ్ చేయబడింది,Billing Issue,Telugu
+నా బిల్లులో తప్పు మొత్తం చూపిస్తోంది,Billing Issue,Telugu
+నా క్రెడిట్ కార్డ్‌లో అనధికారిక ఛార్జ్ ఉంది,Billing Issue,Telugu
+నా సబ్‌స్క్రిప్షన్ రద్దు చేసినా కూడా ఛార్జ్ అవుతోంది,Billing Issue,Telugu
+బ్యాంక్ నుండి రెండుసార్లు డబ్బు కట్ అయింది,Billing Issue,Telugu
+I want to request a refund for my order,Refund Request,English
+"Please refund my payment, the product was defective",Refund Request,English
+I cancelled my order but haven't received my money back,Refund Request,English
+Can I get a refund for the duplicate charge?,Refund Request,English
+I need to return this item and get a full refund,Refund Request,English
+Requesting money back for wrong item sent,Refund Request,English
+Refund not processed after 7 days of cancellation,Refund Request,English
+I want my money refunded immediately,Refund Request,English
+How long does the refund process take?,Refund Request,English
+"I haven't received my refund yet, it's been 10 days",Refund Request,English
+Please initiate the refund process for order #12345,Refund Request,English
+I want a full refund as the product doesn't work,Refund Request,English
+Refund status for my cancelled subscription,Refund Request,English
+When will I receive my money back after cancellation?,Refund Request,English
+I am entitled to a refund under your return policy,Refund Request,English
+Please credit back the amount charged in error,Refund Request,English
+I want to return the product and get a complete refund,Refund Request,English
+My refund request has been pending for weeks,Refund Request,English
+मुझे अपने ऑर्डर के लिए रिफंड चाहिए,Refund Request,Hindi
+"कृपया मेरा भुगतान वापस करें, उत्पाद खराब था",Refund Request,Hindi
+मैंने ऑर्डर रद्द किया लेकिन पैसे नहीं मिले,Refund Request,Hindi
+मुझे पूरा रिफंड चाहिए,Refund Request,Hindi
+रिफंड की प्रक्रिया कब पूरी होगी?,Refund Request,Hindi
+मेरा रिफंड अभी तक नहीं आया,Refund Request,Hindi
+कृपया मेरे खाते में राशि वापस करें,Refund Request,Hindi
+ऑर्डर रद्द करने के बाद पैसे वापस मिलने चाहिए,Refund Request,Hindi
+ನನ್ನ ಆರ್ಡರ್‌ಗೆ ರಿಫಂಡ್ ಬೇಕಾಗಿದೆ,Refund Request,Kannada
+"ದಯವಿಟ್ಟು ನನ್ನ ಹಣ ವಾಪಸ್ ಮಾಡಿ, ಉತ್ಪನ್ನ ದೋಷಪೂರಿತವಾಗಿತ್ತು",Refund Request,Kannada
+ನಾನು ಆರ್ಡರ್ ರದ್ದುಗೊಳಿಸಿದೆ ಆದರೆ ಹಣ ಮರಳಿ ಬಂದಿಲ್ಲ,Refund Request,Kannada
+ಪೂರ್ಣ ರಿಫಂಡ್ ಅಗತ್ಯವಿದೆ,Refund Request,Kannada
+ರಿಫಂಡ್ ಪ್ರಕ್ರಿಯೆ ಎಷ್ಟು ದಿನ ತೆಗೆದುಕೊಳ್ಳುತ್ತದೆ?,Refund Request,Kannada
+ನನ್ನ ರಿಫಂಡ್ ಇನ್ನೂ ಬಂದಿಲ್ಲ,Refund Request,Kannada
+எனது ஆர்டருக்கு பணத்தை திருப்பி கொடுங்கள்,Refund Request,Tamil
+"தயவுசெய்து என் பணத்தை திரும்ப அளியுங்கள், பொருள் சேதமடைந்தது",Refund Request,Tamil
+ஆர்டர் ரத்து செய்தேன் ஆனால் பணம் திரும்பவில்லை,Refund Request,Tamil
+முழு பணத்தையும் திரும்பப் பெற விரும்புகிறேன்,Refund Request,Tamil
+பணத்தை திரும்ப அனுப்புவது எப்போது?,Refund Request,Tamil
+నా ఆర్డర్ కోసం రీఫండ్ కావాలి,Refund Request,Telugu
+"దయచేసి నా డబ్బు తిరిగి ఇవ్వండి, ఉత్పత్తి లోపభూయిష్టంగా ఉంది",Refund Request,Telugu
+ఆర్డర్ రద్దు చేసాను కానీ డబ్బు తిరిగి రాలేదు,Refund Request,Telugu
+పూర్తి రీఫండ్ కావాలి,Refund Request,Telugu
+రీఫండ్ ప్రక్రియ ఎప్పుడు పూర్తవుతుంది?,Refund Request,Telugu
+My order hasn't arrived yet and it's been 2 weeks,Delivery Delay,English
+Where is my package? It's way past the delivery date,Delivery Delay,English
+My shipment is stuck in transit for over a week,Delivery Delay,English
+I haven't received any delivery update for my order,Delivery Delay,English
+The estimated delivery date has passed but nothing arrived,Delivery Delay,English
+Package not delivered even after 10 days,Delivery Delay,English
+Tracking shows delivered but I got nothing,Delivery Delay,English
+My parcel is showing as shipped but I don't have it,Delivery Delay,English
+No delivery confirmation received yet,Delivery Delay,English
+"My order is 5 days late, what is happening?",Delivery Delay,English
+The courier says delivered but package is missing,Delivery Delay,English
+"I urgently need this package, it's been delayed",Delivery Delay,English
+Can you expedite my delivery? It's already overdue,Delivery Delay,English
+My tracking number shows no updates since 3 days,Delivery Delay,English
+Where is my shipment? Expected delivery was yesterday,Delivery Delay,English
+The delivery was supposed to arrive on Monday,Delivery Delay,English
+Still waiting for my order after 2 weeks,Delivery Delay,English
+Package has been in transit for 15 days now,Delivery Delay,English
+मेरा ऑर्डर अभी तक नहीं आया और 2 सप्ताह हो गए,Delivery Delay,Hindi
+मेरा पैकेज कहाँ है? डिलीवरी की तारीख निकल गई,Delivery Delay,Hindi
+मेरी शिपमेंट एक हफ्ते से ट्रांजिट में है,Delivery Delay,Hindi
+मेरे ऑर्डर की डिलीवरी नहीं हुई,Delivery Delay,Hindi
+पार्सल अभी तक नहीं मिला,Delivery Delay,Hindi
+डिलीवरी की स्थिति क्या है?,Delivery Delay,Hindi
+मेरा सामान 10 दिनों से देरी से है,Delivery Delay,Hindi
+शिपमेंट ट्रैकिंग में कोई अपडेट नहीं है,Delivery Delay,Hindi
+"ನನ್ನ ಆರ್ಡರ್ ಇನ್ನೂ ತಲುಪಿಲ್ಲ, 2 ವಾರಗಳಾಗಿದೆ",Delivery Delay,Kannada
+ನನ್ನ ಪ್ಯಾಕೇಜ್ ಎಲ್ಲಿದೆ? ಡೆಲಿವರಿ ದಿನಾಂಕ ಮೀರಿದೆ,Delivery Delay,Kannada
+ಶಿಪ್‌ಮೆಂಟ್ ಒಂದು ವಾರದಿಂದ ಟ್ರಾನ್ಸಿಟ್‌ನಲ್ಲಿ ಸಿಲುಕಿದೆ,Delivery Delay,Kannada
+ನನ್ನ ಆರ್ಡರ್ ತಡವಾಗಿದೆ,Delivery Delay,Kannada
+ಡೆಲಿವರಿ ಯಾವಾಗ ಆಗುತ್ತದೆ?,Delivery Delay,Kannada
+ಪ್ಯಾಕೇಜ್ 15 ದಿನಗಳಿಂದ ಟ್ರಾನ್ಸಿಟ್‌ನಲ್ಲಿದೆ,Delivery Delay,Kannada
+"எனது ஆர்டர் இன்னும் வரவில்லை, 2 வாரங்கள் ஆகிவிட்டன",Delivery Delay,Tamil
+என் பொருள் எங்கே? டெலிவரி தேதி கடந்துவிட்டது,Delivery Delay,Tamil
+என் கப்பல் ஒரு வாரமாக போக்குவரத்தில் சிக்கியுள்ளது,Delivery Delay,Tamil
+டெலிவரி எப்போது வரும்?,Delivery Delay,Tamil
+என் பொருள் இன்னும் வரவில்லை,Delivery Delay,Tamil
+"நా ఆర్డర్ ఇంకా రాలేదు, 2 వారాలు అయింది",Delivery Delay,Telugu
+నా ప్యాకేజీ ఎక్కడ ఉంది? డెలివరీ తేదీ దాటిపోయింది,Delivery Delay,Telugu
+నా షిప్‌మెంట్ వారం రోజులుగా ట్రాన్సిట్‌లో ఉంది,Delivery Delay,Telugu
+డెలివరీ ఎప్పుడు వస్తుంది?,Delivery Delay,Telugu
+నా ఆర్డర్ 10 రోజుల నుండి ఆలస్యంగా ఉంది,Delivery Delay,Telugu
+I forgot my password and cannot login to my account,Account Recovery,English
+"My account has been locked, how do I recover it?",Account Recovery,English
+I cannot access my account after changing my email,Account Recovery,English
+Please help me reset my account credentials,Account Recovery,English
+"I think my account was hacked, need urgent help",Account Recovery,English
+Unable to login after password reset link expired,Account Recovery,English
+Two-factor authentication not working for my account,Account Recovery,English
+I need help recovering my account username,Account Recovery,English
+My account is suspended without any reason,Account Recovery,English
+I cannot receive the OTP for login verification,Account Recovery,English
+Please help me regain access to my account,Account Recovery,English
+Account login is failing even with correct password,Account Recovery,English
+I want to change my account email and recover it,Account Recovery,English
+Reset password email is not arriving in my inbox,Account Recovery,English
+"My account got deactivated, I need it back",Account Recovery,English
+"Cannot login, says my credentials are invalid",Account Recovery,English
+Help me unlock my locked account urgently,Account Recovery,English
+I was logged out of my account and can't get back in,Account Recovery,English
+मैं अपना पासवर्ड भूल गया और लॉगिन नहीं कर सकता,Account Recovery,Hindi
+"मेरा खाता लॉक हो गया, मैं इसे कैसे ठीक करूं?",Account Recovery,Hindi
+मुझे अपना खाता एक्सेस नहीं हो रहा है,Account Recovery,Hindi
+"मेरा खाता हैक हो गया है, कृपया मदद करें",Account Recovery,Hindi
+"ओटीपी नहीं आ रहा है, लॉगिन नहीं हो रहा",Account Recovery,Hindi
+पासवर्ड रीसेट लिंक काम नहीं कर रहा,Account Recovery,Hindi
+"मेरा खाता बंद हो गया है, कृपया खोलें",Account Recovery,Hindi
+लॉगिन करने में समस्या हो रही है,Account Recovery,Hindi
+ನನ್ನ ಪಾಸ್‌ವರ್ಡ್ ಮರೆತಿದ್ದೇನೆ ಮತ್ತು ಲಾಗಿನ್ ಆಗಲು ಸಾಧ್ಯವಿಲ್ಲ,Account Recovery,Kannada
+"ನನ್ನ ಖಾತೆ ಲಾಕ್ ಆಗಿದೆ, ಹೇಗೆ ಚೇತರಿಸಿಕೊಳ್ಳುವುದು?",Account Recovery,Kannada
+"ನನ್ನ ಖಾತೆ ಹ್ಯಾಕ್ ಆಗಿರಬಹುದು, ತುರ್ತು ಸಹಾಯ ಬೇಕು",Account Recovery,Kannada
+"ಒಟಿಪಿ ಬರುತ್ತಿಲ್ಲ, ಲಾಗಿನ್ ಆಗಲು ಸಾಧ್ಯವಿಲ್ಲ",Account Recovery,Kannada
+ಪಾಸ್‌ವರ್ಡ್ ರೀಸೆಟ್ ಮಾಡಲು ಸಹಾಯ ಬೇಕು,Account Recovery,Kannada
+ನನ್ನ ಖಾತೆ ತಡೆಹಿಡಿಯಲಾಗಿದೆ,Account Recovery,Kannada
+"நான் கடவுச்சொல்லை மறந்துவிட்டேன், உள்நுழைய முடியவில்லை",Account Recovery,Tamil
+"என் கணக்கு பூட்டப்பட்டுள்ளது, எப்படி மீட்பது?",Account Recovery,Tamil
+என் கணக்கு ஹேக் ஆகியிருக்கலாம்,Account Recovery,Tamil
+"OTP வரவில்லை, உள்நுழைய முடியவில்லை",Account Recovery,Tamil
+கடவுச்சொல்லை மீட்டமைக்க உதவி வேண்டும்,Account Recovery,Tamil
+"నా పాస్‌వర్డ్ మర్చిపోయాను, లాగిన్ అవ్వలేకపోతున్నాను",Account Recovery,Telugu
+"నా ఖాతా లాక్ అయింది, దయచేసి సహాయం చేయండి",Account Recovery,Telugu
+"నా ఖాతా హ్యాక్ అయింది, అర్జెంట్ సహాయం కావాలి",Account Recovery,Telugu
+"OTP రావడం లేదు, లాగిన్ అవ్వలేకపోతున్నాను",Account Recovery,Telugu
+పాస్‌వర్డ్ రీసెట్ చేయడానికి సహాయం కావాలి,Account Recovery,Telugu
+The product I received is damaged and not working,Product Complaint,English
+This item is completely different from what was advertised,Product Complaint,English
+The quality of this product is very poor and disappointing,Product Complaint,English
+"I received a broken item, this is unacceptable",Product Complaint,English
+The product stopped working after just 2 days of use,Product Complaint,English
+"Received wrong product, not what I ordered",Product Complaint,English
+Product malfunctioned within warranty period,Product Complaint,English
+The item arrived with missing parts,Product Complaint,English
+I am very disappointed with the product quality,Product Complaint,English
+"This is a counterfeit product, not the original brand",Product Complaint,English
+The product has a manufacturing defect,Product Complaint,English
+Product broke down after first use,Product Complaint,English
+I received an expired product,Product Complaint,English
+The product looks nothing like the pictures online,Product Complaint,English
+"Very poor build quality, I want a replacement",Product Complaint,English
+This product is defective and needs to be replaced,Product Complaint,English
+Product is not functioning as described,Product Complaint,English
+I am unhappy with the performance of this product,Product Complaint,English
+The product has scratches and dents on arrival,Product Complaint,English
+This item is fake not original brand,Product Complaint,English
+Product color is different from what I ordered,Product Complaint,English
+I want to exchange this faulty product,Product Complaint,English
+The product overheats after few minutes of use,Product Complaint,English
+Screen is cracked right out of the box,Product Complaint,English
+Battery life is much less than advertised,Product Complaint,English
+The size of this product is completely wrong,Product Complaint,English
+I was charged extra for shipping without notice,Billing Issue,English
+Why is my account showing a pending charge,Billing Issue,English
+I need a detailed breakdown of my charges,Billing Issue,English
+Tax amount on my invoice seems incorrect,Billing Issue,English
+My discount coupon was not applied to the bill,Billing Issue,English
+I am being charged in wrong currency,Billing Issue,English
+The promotional price was not honored on my bill,Billing Issue,English
+My subscription was renewed at a higher price,Billing Issue,English
+I see hidden fees on my latest invoice,Billing Issue,English
+Please explain why my bill is so high this month,Billing Issue,English
+I need a receipt for my last payment,Billing Issue,English
+My auto-pay was charged on the wrong date,Billing Issue,English
+The installment amount does not match the agreement,Billing Issue,English
+I was promised a free trial but got charged,Billing Issue,English
+My refund was only partial not the full amount,Refund Request,English
+The refund was credited to wrong account,Refund Request,English
+I returned the item a week ago but no refund yet,Refund Request,English
+Can I get store credit instead of refund,Refund Request,English
+My refund request was rejected unfairly,Refund Request,English
+I need urgent refund as I need the money,Refund Request,English
+When will my refund be processed to my bank,Refund Request,English
+The product was not as described I need money back,Refund Request,English
+I paid for express delivery but got standard,Refund Request,English
+Please process my warranty claim refund,Refund Request,English
+I want compensation for the inconvenience caused,Refund Request,English
+How do I track my refund status online,Refund Request,English
+My cashback offer was not credited,Refund Request,English
+I cancelled within 24 hours so I deserve full refund,Refund Request,English
+My delivery is stuck at the warehouse for days,Delivery Delay,English
+The courier has not attempted delivery even once,Delivery Delay,English
+My order was supposed to be same day delivery,Delivery Delay,English
+I paid extra for fast shipping but it is late,Delivery Delay,English
+The delivery person marked it delivered but I did not get it,Delivery Delay,English
+My package is going back and forth between cities,Delivery Delay,English
+No one is answering about my delivery status,Delivery Delay,English
+I need this order before the weekend urgently,Delivery Delay,English
+The estimated time keeps changing every day,Delivery Delay,English
+My order has been processing for too long,Delivery Delay,English
+I want to change the delivery address but it is too late,Delivery Delay,English
+The delivery was attempted when nobody was home,Delivery Delay,English
+Why is international shipping taking so long,Delivery Delay,English
+My express order is slower than regular shipping,Delivery Delay,English
+I changed my password but still cannot log in,Account Recovery,English
+My account shows suspicious login activity,Account Recovery,English
+I need to update my phone number for verification,Account Recovery,English
+The security questions are not working for me,Account Recovery,English
+My email address associated with account is old,Account Recovery,English
+I got logged out and session expired,Account Recovery,English
+My profile information is showing incorrectly,Account Recovery,English
+I want to enable two factor authentication,Account Recovery,English
+Someone else is using my account without permission,Account Recovery,English
+I need to verify my identity to access account,Account Recovery,English
+My account was disabled due to inactivity,Account Recovery,English
+I forgot my username and email both,Account Recovery,English
+The verification code is not arriving on my phone,Account Recovery,English
+I want to delete my account permanently,Account Recovery,English
+मुझे जो उत्पाद मिला वह क्षतिग्रस्त है और काम नहीं कर रहा,Product Complaint,Hindi
+यह वस्तु विज्ञापित से बिल्कुल अलग है,Product Complaint,Hindi
+इस उत्पाद की गुणवत्ता बहुत खराब है,Product Complaint,Hindi
+उत्पाद पहले उपयोग में ही खराब हो गया,Product Complaint,Hindi
+गलत उत्पाद भेजा गया है,Product Complaint,Hindi
+उत्पाद में निर्माण दोष है,Product Complaint,Hindi
+"बहुत घटिया गुणवत्ता है, बदलाव चाहिए",Product Complaint,Hindi
+"उत्पाद टूटा हुआ मिला, यह स्वीकार्य नहीं है",Product Complaint,Hindi
+ನನಗೆ ಸಿಕ್ಕ ಉತ್ಪನ್ನ ಹಾನಿಗೊಂಡಿದೆ ಮತ್ತು ಕಾರ್ಯ ನಿರ್ವಹಿಸುತ್ತಿಲ್ಲ,Product Complaint,Kannada
+ಈ ವಸ್ತು ಜಾಹೀರಾತಿನಿಂದ ಸಂಪೂರ್ಣ ಭಿನ್ನವಾಗಿದೆ,Product Complaint,Kannada
+ಉತ್ಪನ್ನದ ಗುಣಮಟ್ಟ ತುಂಬಾ ಕಳಪೆಯಾಗಿದೆ,Product Complaint,Kannada
+ಉತ್ಪನ್ನ ಮೊದಲ ಬಳಕೆಯಲ್ಲೇ ಕೆಟ್ಟಿದೆ,Product Complaint,Kannada
+ತಪ್ಪು ಉತ್ಪನ್ನ ಕಳುಹಿಸಲಾಗಿದೆ,Product Complaint,Kannada
+ಉತ್ಪನ್ನದಲ್ಲಿ ತಯಾರಿಕಾ ದೋಷವಿದೆ,Product Complaint,Kannada
+"நான் பெற்ற பொருள் சேதமடைந்துள்ளது, வேலை செய்யவில்லை",Product Complaint,Tamil
+இந்த பொருளின் தரம் மிகவும் மோசமாக உள்ளது,Product Complaint,Tamil
+இந்த பொருள் விளம்பரத்தில் காட்டியதிலிருந்து முற்றிலும் மாறுபட்டது,Product Complaint,Tamil
+தவறான பொருள் அனுப்பப்பட்டுள்ளது,Product Complaint,Tamil
+பொருள் உடைந்த நிலையில் வந்தது,Product Complaint,Tamil
+నాకు వచ్చిన ఉత్పత్తి దెబ్బతిన్నది మరియు పనిచేయడం లేదు,Product Complaint,Telugu
+ఈ ఉత్పత్తి నాణ్యత చాలా తక్కువగా ఉంది,Product Complaint,Telugu
+ఈ వస్తువు ప్రకటనలో చూపించినదానికంటే పూర్తిగా వేరుగా ఉంది,Product Complaint,Telugu
+తప్పు ఉత్పత్తి పంపబడింది,Product Complaint,Telugu
+ఉత్పత్తి మొదటి వాడకంలోనే పాడైంది,Product Complaint,Telugu
+The product has a terrible smell and looks used,Product Complaint,English
+उत्पाद की पैकेजिंग टूटी हुई थी और अंदर का सामान क्षतिग्रस्त था,Product Complaint,Hindi
+ಉತ್ಪನ್ನ ವಿವರಣೆಗೆ ಹೊಂದಿಕೆಯಾಗುತ್ತಿಲ್ಲ,Product Complaint,Kannada
+பொருளின் வண்ணம் நான் ஆர்டர் செய்ததிலிருந்து வேறுபட்டது,Product Complaint,Tamil
+ఉత్పత్తి వారంటీ కాలంలోనే పనిచేయడం ఆపేసింది,Product Complaint,Telugu
+"ఈ ఉత్పత్తి నకిలీది, అసలు బ్రాండ్ కాదు",Product Complaint,Telugu
+Nanna account lock agide,Account Recovery,Kannada-English
+OTP bartilla login agtilla,Account Recovery,Kannada-English
+Password reset link work agtilla,Account Recovery,Kannada-English
+Nanna account hack agirbahudu,Account Recovery,Kannada-English
+Nange account access sigtilla,Account Recovery,Kannada-English
+Mera account lock ho gaya,Account Recovery,Hindi-English
+OTP nahi aa raha,Account Recovery,Hindi-English
+Password reset link kaam nahi kar raha,Account Recovery,Hindi-English
+Mera account hack ho gaya,Account Recovery,Hindi-English
+Main login nahi kar paa raha,Account Recovery,Hindi-English
+Na account lock ayyindi,Account Recovery,Telugu-English
+OTP raavatledu,Account Recovery,Telugu-English
+Password reset link pani cheyatledu,Account Recovery,Telugu-English
+Na account hack ayyindi,Account Recovery,Telugu-English
+Nenu login avvalekapothunna,Account Recovery,Telugu-English
+En account lock aayiduchu,Account Recovery,Tamil-English
+OTP varala,Account Recovery,Tamil-English
+Password reset link work aagala,Account Recovery,Tamil-English
+En account hack aagiduchu,Account Recovery,Tamil-English
+Enakku login panna mudiyala,Account Recovery,Tamil-English
+Nanna order tumba late agide,Delivery Delay,Kannada-English
+Package ellide?,Delivery Delay,Kannada-English
+Delivery innu agilla,Delivery Delay,Kannada-English
+Tracking update bartilla,Delivery Delay,Kannada-English
+Mera package kahan hai,Delivery Delay,Hindi-English
+Delivery bahut late ho gayi,Delivery Delay,Hindi-English
+Tracking update nahi aa raha,Delivery Delay,Hindi-English
+Mera order abhi tak deliver nahi hua,Delivery Delay,Hindi-English
+Na package ekkada undi,Delivery Delay,Telugu-English
+Delivery chala late ayyindi,Delivery Delay,Telugu-English
+Tracking update ledu,Delivery Delay,Telugu-English
+Na order inka deliver avvaledu,Delivery Delay,Telugu-English
+En package enga irukku,Delivery Delay,Tamil-English
+Delivery romba late aagiduchu,Delivery Delay,Tamil-English
+Tracking update varala,Delivery Delay,Tamil-English
+En order innum deliver aagala,Delivery Delay,Tamil-English
+Product first use alle kettaitu,Product Complaint,Kannada-English
+Wrong product kalisidare,Product Complaint,Kannada-English
+Product quality kettagide,Product Complaint,Kannada-English
+Product work agtilla,Product Complaint,Kannada-English
+Product pehle use mein kharab ho gaya,Product Complaint,Hindi-English
+Galat product bheja gaya,Product Complaint,Hindi-English
+Product quality bahut kharab hai,Product Complaint,Hindi-English
+Product kaam nahi kar raha,Product Complaint,Hindi-English
+Product first use lone paadayindi,Product Complaint,Telugu-English
+Tappu product pampincharu,Product Complaint,Telugu-English
+Product quality chala poor undi,Product Complaint,Telugu-English
+Product pani cheyatledu,Product Complaint,Telugu-English
+Product first use la damage aagiduchu,Product Complaint,Tamil-English
+Thappana product anupirukanga,Product Complaint,Tamil-English
+Product quality romba mosam,Product Complaint,Tamil-English
+Product work aagala,Product Complaint,Tamil-English
+Nanage full refund beku,Refund Request,Kannada-English
+Nanna hana vaapas kodi,Refund Request,Kannada-English
+Refund innu bandilla,Refund Request,Kannada-English
+Mujhe full refund chahiye,Refund Request,Hindi-English
+Mera refund abhi tak nahi aaya,Refund Request,Hindi-English
+Paise wapas chahiye,Refund Request,Hindi-English
+Naaku full refund kavali,Refund Request,Telugu-English
+Na refund inka raledu,Refund Request,Telugu-English
+Dabbulu tirigi ivvandi,Refund Request,Telugu-English
+Enakku full refund venum,Refund Request,Tamil-English
+En refund innum varala,Refund Request,Tamil-English
+Panam thirupi venum,Refund Request,Tamil-English
+Eradu sala amount cut aagide,Billing Issue,Kannada-English
+Nanna account inda extra hana cut agide,Billing Issue,Kannada-English
+Mere paise do baar kat gaye,Billing Issue,Hindi-English
+Mere account se extra paise kat gaye,Billing Issue,Hindi-English
+Rendu saarlu amount cut ayyindi,Billing Issue,Telugu-English
+Na account nunchi extra money cut ayyindi,Billing Issue,Telugu-English
+Rendu murai amount cut aayiduchu,Billing Issue,Tamil-English
+En account la extra amount cut aayiduchu,Billing Issue,Tamil-English
+Mera password bhool gaya,Account Recovery,Hindi-English
+Mujhe account access nahi mil raha,Account Recovery,Hindi-English
+Mera account disable ho gaya,Account Recovery,Hindi-English
+Mera order abhi tak nahi aaya,Delivery Delay,Hindi-English
+Mera parcel abhi tak deliver nahi hua,Delivery Delay,Hindi-English
+Mera order 10 din se late hai,Delivery Delay,Hindi-English
+Mera shipment transit mein atka hua hai,Delivery Delay,Hindi-English
+Delivery status dikha nahi raha,Delivery Delay,Hindi-English
+Product kharab hai,Product Complaint,Hindi-English
+Mujhe damaged product mila,Product Complaint,Hindi-English
+Yeh product kaam nahi kar raha,Product Complaint,Hindi-English
+Jo product mila wo toot gaya hai,Product Complaint,Hindi-English
+Received product alag nikla,Product Complaint,Hindi-English
+Mujhe refund chahiye,Refund Request,Hindi-English
+Refund process kab complete hoga,Refund Request,Hindi-English
+Maine order cancel kiya paisa nahi mila,Refund Request,Hindi-English
+Mujhe galat bill mila,Billing Issue,Hindi-English
+Mera bill amount galat hai,Billing Issue,Hindi-English
+Credit card se extra charge lag gaya,Billing Issue,Hindi-English
+Do baar payment deduct ho gaya,Billing Issue,Hindi-English
+मेरे बिल में छूट नहीं लगी है,Billing Issue,Hindi
+कूपन कोड लगाने के बाद भी पूरी कीमत ली गई,Billing Issue,Hindi
+अतिरिक्त शुल्क क्यों लगाया गया,Billing Issue,Hindi
+गलत राशि काटी गई है मेरे खाते से,Billing Issue,Hindi
+बैंक से ज्यादा पैसे कट गए हैं,Billing Issue,Hindi
+मेरे बिल में अतिरिक्त टैक्स जोड़ दिया गया,Billing Issue,Hindi
+शिपिंग के लिए अलग से चार्ज क्यों लिया,Billing Issue,Hindi
+प्रोमोशनल छूट मेरे बिल में नहीं दिखाई दे रही,Billing Issue,Hindi
+मेरा रिफंड कब तक आएगा,Refund Request,Hindi
+प्रोडक्ट वापस कर दिया पर पैसे नहीं मिले,Refund Request,Hindi
+कैशबैक ऑफर क्रेडिट नहीं हुआ,Refund Request,Hindi
+पैसे जल्दी वापस करो,Refund Request,Hindi
+रिफंड अभी तक प्रोसेस नहीं हुआ है,Refund Request,Hindi
+मैंने सामान लौटाया लेकिन रिफंड नहीं मिला,Refund Request,Hindi
+मेरा रिफंड गलत खाते में गया है,Refund Request,Hindi
+वारंटी क्लेम का रिफंड कब मिलेगा,Refund Request,Hindi
+मेरा सामान कहाँ अटका है,Delivery Delay,Hindi
+कूरियर वाला आया ही नहीं,Delivery Delay,Hindi
+ट्रैकिंग में कोई अपडेट नहीं दिख रहा,Delivery Delay,Hindi
+डिलीवरी बहुत देर हो रही है,Delivery Delay,Hindi
+मेरा ऑर्डर गलत शहर में चला गया,Delivery Delay,Hindi
+एक्सप्रेस डिलीवरी के पैसे दिए लेकिन अभी तक नहीं आया,Delivery Delay,Hindi
+पार्सल वापस जा रहा है क्यों,Delivery Delay,Hindi
+मेरा ऑर्डर 15 दिनों से ट्रांजिट में है,Delivery Delay,Hindi
+उत्पाद की बैटरी जल्दी खत्म हो जाती है,Product Complaint,Hindi
+प्रोडक्ट का रंग बिल्कुल अलग है,Product Complaint,Hindi
+प्रोडक्ट गर्म हो जाता है बहुत जल्दी,Product Complaint,Hindi
+साइज़ गलत आया है बदलवाना है,Product Complaint,Hindi
+ನನ್ನ ಬಿಲ್‌ನಲ್ಲಿ ಡಿಸ್ಕೌಂಟ್ ಅನ್ವಯವಾಗಿಲ್ಲ,Billing Issue,Kannada
+ಹೆಚ್ಚುವರಿ ಶುಲ್ಕ ಹಾಕಲಾಗಿದೆ ಯಾಕೆ,Billing Issue,Kannada
+ತಪ್ಪಾದ ಮೊತ್ತ ಕಡಿತಗೊಂಡಿದೆ ನನ್ನ ಖಾತೆಯಿಂದ,Billing Issue,Kannada
+ಕೂಪನ್ ಕೋಡ್ ಅನ್ವಯ ಆಗಲಿಲ್ಲ,Billing Issue,Kannada
+ಶಿಪ್ಪಿಂಗ್ ಶುಲ್ಕ ಪ್ರತ್ಯೇಕವಾಗಿ ಹಾಕಿದ್ದಾರೆ,Billing Issue,Kannada
+ಪ್ರಮೋಷನಲ್ ಬೆಲೆ ನನ್ನ ಬಿಲ್‌ನಲ್ಲಿ ತೋರಿಸಿಲ್ಲ,Billing Issue,Kannada
+ನನ್ನ ಪಾರ್ಸೆಲ್ ಎಲ್ಲಿ ಅಟಕಿದೆ ಗೊತ್ತಾಗುತ್ತಿಲ್ಲ,Delivery Delay,Kannada
+ಕೊರಿಯರ್ ಬಂದೇ ಇಲ್ಲ ನಮ್ಮ ಮನೆಗೆ,Delivery Delay,Kannada
+ಡೆಲಿವರಿ ತುಂಬಾ ತಡವಾಗಿದೆ ಏನಾಗಿದೆ,Delivery Delay,Kannada
+ಎಕ್ಸ್‌ಪ್ರೆಸ್ ಡೆಲಿವರಿಗೆ ಪಾವತಿಸಿದೆ ಆದರೆ ಇನ್ನೂ ಬಂದಿಲ್ಲ,Delivery Delay,Kannada
+ನನ್ನ ಆರ್ಡರ್ ತಪ್ಪು ನಗರಕ್ಕೆ ಹೋಗಿದೆ,Delivery Delay,Kannada
+ಟ್ರ್ಯಾಕಿಂಗ್ ಅಪ್‌ಡೇಟ್ ಮೂರು ದಿನಗಳಿಂದ ಇಲ್ಲ,Delivery Delay,Kannada
+ಪ್ಯಾಕೇಜ್ ಹತ್ತು ದಿನಗಳಿಂದ ಟ್ರಾನ್ಸಿಟ್‌ನಲ್ಲಿದೆ,Delivery Delay,Kannada
+ರಿಫಂಡ್ ಯಾವಾಗ ಬರುತ್ತದೆ ಹೇಳಿ,Refund Request,Kannada
+ಉತ್ಪನ್ನ ವಾಪಸ್ ಮಾಡಿದೆ ಆದರೆ ಹಣ ಮರಳಿಲ್ಲ,Refund Request,Kannada
+ನನ್ನ ರಿಫಂಡ್ ತಪ್ಪು ಖಾತೆಗೆ ಹೋಗಿದೆ,Refund Request,Kannada
+ಕ್ಯಾಶ್‌ಬ್ಯಾಕ್ ಕ್ರೆಡಿಟ್ ಆಗಿಲ್ಲ,Refund Request,Kannada
+ಉತ್ಪನ್ನ ಬಹಳ ಬೇಗ ಬಿಸಿಯಾಗುತ್ತದೆ,Product Complaint,Kannada
+ಬ್ಯಾಟರಿ ಬಹಳ ಬೇಗ ಮುಗಿಯುತ್ತದೆ,Product Complaint,Kannada
+ಸೈಜ್ ತಪ್ಪಾಗಿ ಬಂದಿದೆ ಬದಲಾಯಿಸಿ,Product Complaint,Kannada
+என் பில்லில் தள்ளுபடி பொருந்தவில்லை,Billing Issue,Tamil
+கூடுதல் கட்டணம் ஏன் வசூலிக்கப்பட்டது,Billing Issue,Tamil
+தவறான தொகை என் கணக்கிலிருந்து கழிக்கப்பட்டது,Billing Issue,Tamil
+கூப்பன் குறியீடு பொருந்தவில்லை,Billing Issue,Tamil
+கப்பல் கட்டணம் தனியாக வசூலிக்கப்பட்டது,Billing Issue,Tamil
+இந்த மாதம் மிக அதிக பில் வந்துள்ளது,Billing Issue,Tamil
+என் பொருள் எங்கே சிக்கியுள்ளது தெரியவில்லை,Delivery Delay,Tamil
+கூரியர் வீட்டிற்கு வரவே இல்லை,Delivery Delay,Tamil
+டெலிவரி மிகவும் தாமதமாகிறது ஏன்,Delivery Delay,Tamil
+எக்ஸ்பிரஸ் டெலிவரிக்கு பணம் செலுத்தியும் வரவில்லை,Delivery Delay,Tamil
+என் ஆர்டர் தவறான நகரத்திற்கு சென்றுள்ளது,Delivery Delay,Tamil
+டிராக்கிங் புதுப்பிப்பு மூன்று நாட்களாக இல்லை,Delivery Delay,Tamil
+பார்சல் பத்து நாட்களாக போக்குவரத்தில் உள்ளது,Delivery Delay,Tamil
+ரீஃபண்ட் எப்போது வரும் சொல்லுங்கள்,Refund Request,Tamil
+பொருளை திருப்பி அனுப்பினேன் ஆனால் பணம் வரவில்லை,Refund Request,Tamil
+என் ரீஃபண்ட் தவறான கணக்கிற்கு சென்றுள்ளது,Refund Request,Tamil
+கேஷ்பேக் கிரெடிட் ஆகவில்லை,Refund Request,Tamil
+பொருள் மிக விரைவாக சூடாகிறது,Product Complaint,Tamil
+பேட்டரி மிக விரைவாக தீர்ந்துவிடுகிறது,Product Complaint,Tamil
+அளவு தவறாக வந்துள்ளது மாற்ற வேண்டும்,Product Complaint,Tamil
+నా బిల్లులో డిస్కౌంట్ వర్తించలేదు,Billing Issue,Telugu
+అదనపు ఛార్జ్ ఎందుకు విధించబడింది,Billing Issue,Telugu
+తప్పు మొత్తం నా ఖాతా నుండి కట్ అయింది,Billing Issue,Telugu
+కూపన్ కోడ్ వర్తించలేదు,Billing Issue,Telugu
+షిప్పింగ్ ఛార్జ్ విడిగా వేశారు,Billing Issue,Telugu
+ఈ నెల బిల్ చాలా ఎక్కువగా వచ్చింది,Billing Issue,Telugu
+నా పార్సెల్ ఎక్కడ ఆగిపోయిందో తెలియదు,Delivery Delay,Telugu
+కొరియర్ మా ఇంటికి రానే లేదు,Delivery Delay,Telugu
+డెలివరీ చాలా ఆలస్యమవుతోంది ఎందుకు,Delivery Delay,Telugu
+ఎక్స్‌ప్రెస్ డెలివరీకి డబ్బు కట్టాను కానీ రాలేదు,Delivery Delay,Telugu
+నా ఆర్డర్ తప్పు సిటీకి వెళ్ళింది,Delivery Delay,Telugu
+ట్రాకింగ్ అప్‌డేట్ మూడు రోజులుగా లేదు,Delivery Delay,Telugu
+రీఫండ్ ఎప్పుడు వస్తుంది చెప్పండి,Refund Request,Telugu
+ప్రొడక్ట్ తిరిగి పంపాను కానీ డబ్బు రాలేదు,Refund Request,Telugu
+నా రీఫండ్ తప్పు ఖాతాకు వెళ్ళింది,Refund Request,Telugu
+క్యాష్‌బ్యాక్ క్రెడిట్ కాలేదు,Refund Request,Telugu
+ఉత్పత్తి చాలా త్వరగా వేడెక్కుతోంది,Product Complaint,Telugu
+బ్యాటరీ చాలా తొందరగా అయిపోతోంది,Product Complaint,Telugu
+సైజు తప్పుగా వచ్చింది మార్చాలి,Product Complaint,Telugu
+Nanna bill alli discount apply aagilla,Billing Issue,Kannada-English
+Extra charge haakidaare yaake,Billing Issue,Kannada-English
+Tappu amount cut aagide nanna account inda,Billing Issue,Kannada-English
+Bill amount tumba jasti bandide,Billing Issue,Kannada-English
+Nanna parcel elli atakide gottagtilla,Delivery Delay,Kannada-English
+Courier bande illa namma manege,Delivery Delay,Kannada-English
+En bill la discount apply aagala,Billing Issue,Tamil-English
+Extra charge potrukanga yen,Billing Issue,Tamil-English
+Thappu amount cut aayiduchu en account la,Billing Issue,Tamil-English
+En parcel enga sikkiyirukku theriyala,Delivery Delay,Tamil-English
+Courier veetukku varavey illa,Delivery Delay,Tamil-English
+Na bill lo discount apply avvaledu,Billing Issue,Telugu-English
+Extra charge enduku vesaru,Billing Issue,Telugu-English
+Tappu amount cut ayyindi na account nundi,Billing Issue,Telugu-English
+Na parcel ekkada aagipoyindo teliyadu,Delivery Delay,Telugu-English
+Courier maa intiki raane ledu,Delivery Delay,Telugu-English
+Mera bill mein discount apply nahi hua,Billing Issue,Hindi-English
+Extra shipping charge kyun laga,Billing Issue,Hindi-English
+Mera parcel kahan atka hua hai,Delivery Delay,Hindi-English
+Courier wala aaya hi nahi ghar pe,Delivery Delay,Hindi-English
+Mera refund galat account mein gaya,Refund Request,Hindi-English
+Product wapas kiya par paisa nahi aaya,Refund Request,Hindi-English
+Product bahut jaldi garam ho jata hai,Product Complaint,Hindi-English
+Battery bahut jaldi khatam ho jaati hai,Product Complaint,Hindi-English
