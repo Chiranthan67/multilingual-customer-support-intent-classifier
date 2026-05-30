@@ -36,3 +36,8 @@ Thumbs.db
 # IDE
 .vscode/
 .idea/
+
+# Unnecessary project files
+bottom.py
+expand_dataset.py
+cached_metrics*.json
